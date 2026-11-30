@@ -8,10 +8,10 @@ Sistem Pendukung Keputusan (SPK) untuk membantu proses evaluasi dan pemilihan ca
 * **Kelas:** R7X
 * **Kelompok:** Kelompok 1
 * **Anggota Kelompok:**
-  * Mochamad Syahdan Febriyan
-  * Andika Saputra
-  * Julian Permana
-  * Muhammad Dzaky Permana
+  * Mochamad Syahdan Febriyan 1824
+  * Andika Saputra 1843
+  * Julian Permana 1822
+  * Muhammad Dzaky Permana 1837
 
 ## Struktur Repositori
 
