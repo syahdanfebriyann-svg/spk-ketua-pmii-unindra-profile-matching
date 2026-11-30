@@ -1,0 +1,22 @@
+# Berkas hasil kompilasi & build Java
+*.class
+*.jar
+target/
+build/
+out/
+
+# Konfigurasi IDE (NetBeans / IntelliJ / VS Code)
+.idea/
+*.iml
+nbproject/private/
+.vscode/
+
+# Berkas konfigurasi sensitif & kredensial database
+.env
+config.properties
+db.properties
+
+# Berkas sementara sistem operasi
+.DS_Store
+Thumbs.db
+```[cite: 38]
